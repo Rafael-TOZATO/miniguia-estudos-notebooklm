@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="analise-credito-ia-governanca-banner.png" alt="Análise de Crédito, IA e Governança Banner" width="100%">
+  <img src="1795844739106.gif" alt="Análise de Tendências e Rede de Dados — Visualização em Movimento" title="Análise de Tendências e Rede de Dados — Visualização em Movimento" width="100%">
 </p>
 
 <p align="center">
