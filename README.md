@@ -3,19 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-AI%20Engineer-success?style=for-the-badge&logo=git" alt="Status">
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-blue?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Governança-Indústria%204.0-orange?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/Python-%20AI-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python & IA">
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-purple?style=for-the-badge&logo=ercot&logoColor=white" alt="Lean Six Sigma">
+  <img src="https://img.shields.io/badge/NotebookLM-IA%20%26%20Pesquisa-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="NotebookLM">
+  <img src="https://img.shields.io/badge/Python-An%C3%A1lise%20%26%20Dados-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Versionamento-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git e GitHub">
+  <img src="https://img.shields.io/badge/Branch%20Protection-Ativo-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="Branch Protection Ativo">
 </p>
 
 # Acelere sua Aprendizagem com IA: Explore o Poder do NotebookLM
-
-> **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
-> [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-dev-hub.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
-
-![Branch Protection](https://img.shields.io/badge/branch%20protection-active-success)
 
 ## 1. Contexto e Objetivos
 * **Assunto de Interesse:** Análise de crédito, renegociação de dívidas, saneamento de passivos e estratégias de governança financeira pessoal com foco no mapeamento e rastreabilidade.
@@ -54,13 +48,14 @@ O caderno temático foi construído com base em 4 fontes primárias, unindo dire
 1. **Prompt de Auditoria de Passivos:** "Análise o histórico de crédito consolidado e aponte eventuais divergências ou contratos pendentes de baixa sistêmica pelas instituições."
 2. **Prompt de Projeção de Recuperação:** "Com base no cronograma de quitação e metas de score, elabore um plano de ação trimestral para blindagem do CPF."
 
-## Autor
+---
 
-**Rafael Ornelas Tozato**
+<p align="center">
+  <b>Rafael Ornelas Tozato</b><br>
+  Engenharia Química | Garantia da Qualidade | Governança 4.0
+</p>
 
-Engenharia Química | Garantia da Qualidade | Governança 4.0
-
-# 📬 CONTATOS E PERFIS
+## 📬 CONTATOS E PERFIS
 
 💻 **PROJECTS & PORTFOLIOS**
 * **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
@@ -84,3 +79,4 @@ Engenharia Química | Garantia da Qualidade | Governança 4.0
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
+  
